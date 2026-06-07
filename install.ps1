@@ -1,7 +1,7 @@
 # Installs the AdSense Claude Code skill into $env:USERPROFILE\.claude\skills\adsense
 $ErrorActionPreference = "Stop"
 
-$repo = "https://github.com/<your-username>/adsense-skill.git"
+$repo = "https://github.com/eldhopaulose/adsense-skill.git"
 $dest = Join-Path $env:USERPROFILE ".claude\skills"
 $tmp  = Join-Path $env:TEMP ("adsense-skill-" + [System.Guid]::NewGuid().ToString())
 

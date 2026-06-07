@@ -2,7 +2,7 @@
 # Installs the AdSense Claude Code skill into ~/.claude/skills/adsense
 set -euo pipefail
 
-REPO="https://github.com/<your-username>/adsense-skill.git"
+REPO="https://github.com/eldhopaulose/adsense-skill.git"
 DEST="${HOME}/.claude/skills"
 TMP="$(mktemp -d)"
 

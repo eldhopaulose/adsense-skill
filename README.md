@@ -22,14 +22,14 @@ The skill is the `adsense/` folder. Copy it into your Claude Code skills directo
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/<your-username>/adsense-skill.git
+git clone https://github.com/eldhopaulose/adsense-skill.git
 cp -r adsense-skill/adsense ~/.claude/skills/
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/<your-username>/adsense-skill.git
+git clone https://github.com/eldhopaulose/adsense-skill.git
 Copy-Item -Recurse adsense-skill\adsense $env:USERPROFILE\.claude\skills\
 ```
 
@@ -38,13 +38,13 @@ Copy-Item -Recurse adsense-skill\adsense $env:USERPROFILE\.claude\skills\
 macOS / Linux:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<your-username>/adsense-skill/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/eldhopaulose/adsense-skill/main/install.sh | bash
 ```
 
 Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/<your-username>/adsense-skill/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/eldhopaulose/adsense-skill/main/install.ps1 | iex
 ```
 
 After installing, restart Claude Code so it picks up the new skill.
