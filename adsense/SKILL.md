@@ -10,7 +10,7 @@ description: >
 user-invokable: true
 argument-hint: "[url]"
 license: MIT
-allowed-tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
+allowed-tools: Read, Write, Grep, Glob, Bash, WebFetch, WebSearch
 metadata:
   author: orisonsoftware
   version: "1.0.0"
@@ -154,6 +154,25 @@ Immediate Fixes
 ```
 
 For **every** issue, cite the relevant Google policy category (e.g., "Publisher Content Policies — Dangerous content", "Spam Policies — Scaled content abuse").
+
+## Output Files (required)
+
+After completing the audit, **always save the results to files** in an `adsense-audit/` folder inside the current project (working) directory. Create the folder if it does not exist, then write two files with the `Write` tool:
+
+1. **`adsense-audit/audit.md`** — the full audit report using the structure above, **excluding** the `## Action Plan` section. Include the executive summary, all severity-grouped issues, every assessment section, scoring breakdown, optimization opportunities, ad placement recommendations, and the verdict.
+
+2. **`adsense-audit/action-plan.md`** — only the action plan, organized as:
+   - `## Immediate Fixes` (Critical / blocking approval)
+   - `## 30-Day Fixes` (High priority)
+   - `## 90-Day Improvements` (Medium / Low, optimization)
+
+   Each item should be an actionable checklist line (`- [ ] ...`) that references the issue and its cited Google policy category.
+
+Guidelines for the files:
+- Begin each file with an H1 title, the audited URL, and the audit date.
+- Use the project root (current working directory) as the base — write to `adsense-audit/audit.md` and `adsense-audit/action-plan.md` (relative paths). Do **not** write outside the project.
+- If `adsense-audit/audit.md` already exists from a previous run, overwrite it (it reflects the latest audit).
+- After writing, print a short confirmation to the user listing the two file paths and the overall score/verdict. Still show the executive summary inline in the chat so the user sees results immediately without opening the files.
 
 ## Important Rules
 
